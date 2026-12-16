@@ -18,11 +18,17 @@ public class Main {
                 max = Math.max(max,cnt);
                 break;
             }
-            
-            if(arr[i+1]*arr[i] < 0){
+
+            if(Integer.signum(arr[i+1]) != Integer.signum(arr[i])){ 
                 max = Math.max(max,cnt);
                 cnt = 0;
             }
+            
+            // 최초풀이임. 오버 플로 위험이 있어서 직접 부호 비교로 바꾸는게 현명 
+            // if(arr[i+1]*arr[i] < 0){ 
+            //     max = Math.max(max,cnt);
+            //     cnt = 0;
+            // }
         }
 
         System.out.println(max);
