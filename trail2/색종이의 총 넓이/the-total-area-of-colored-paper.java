@@ -11,8 +11,21 @@ public class Main {
         }
         // Please write your code here.
         /*
-        꼭짓점으로 부터 항상 8
+        꼭짓점으로 부터 항상 길이가 8
+
+        실수 한점
+        처음 생각: 길이가 8 이니까 시작지점 -> 8까지로 잡아야 겟다 
+        for(int j = x[i]; j < 8;j++){
+                for(int k = y[i]; k < 8;k++){
+                    board[OFFSET+j][OFFSET+k] ++;
+                }   
+            }
+
+        하지만 시작 지점이 바뀌면 종료지점도 함께 바뀌어야 했음 
         
+        항상 왼쪽 아래 시작이니까 범위를 시작지점 + 8 로 잡아야 함 
+        x -> x+8까지
+        y -> x+8까지
         */
         int SIZE = 201;
         int OFFSET = 100;
