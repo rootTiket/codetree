@@ -17,7 +17,8 @@ public class Main {
         int cury =0;
         int dir = 0;
         for(int i = 1; i< n*m;i++){
-            word = (word - 'A' + 1) % 26 + 'A';
+            word ++;
+            if(word > 'Z') word = 'A';
 
             int nx = curx + dx[dir];
             int ny = cury + dy[dir];
