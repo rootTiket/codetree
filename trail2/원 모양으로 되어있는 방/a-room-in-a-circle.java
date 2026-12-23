@@ -38,6 +38,13 @@ public class Main {
                 sum += arr[next] * dist;
                 next = (next+1)%n;
                 dist++;
+                /*
+                이 부분은 next변수를 없애고 
+                sum += arr[(i+j) % n] * j 로 표현이 가능 
+                왜냐하면 i+j -> i에서 j만큼 떨어져있다고 하는거고, 내부 for문에서 j를 1씩 늘려주고 있기 때문
+                초깃값에서도 0+0 이므로 문제가 안됨. (제자리 인 경우)
+
+                */
             }
 
             min = Math.min(min,sum);
