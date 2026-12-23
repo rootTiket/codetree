@@ -9,7 +9,7 @@ public class Main {
         int min = 0;
         for(int i =0 ;i<l;i++){
             StringBuilder sb = new StringBuilder(a);
-            sb.setCharAt(i, a.charAt(i) == '0' ? '1' : '0');
+            sb.replace(i,i+1,a.charAt(i) == '0' ? "1" : "0");
             int ten = Integer.parseInt(sb.toString(),2);
             min = Math.max(ten, min);
         }
