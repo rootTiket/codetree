@@ -9,15 +9,12 @@ public class Main {
         }
         // Please write your code here.
 
-        System.out.println(findMax(0,arr));
-        
+        System.out.println(getMax(0, arr));
     }
 
-public static int findMax(int idx, int[] arr) {
-    if (idx == arr.length - 1) {
-        return arr[idx];
-    }
+    public static int getMax(int i, int[] arr){
+        if(i == arr.length -1) return arr[i];
 
-    return Math.max(arr[idx], findMax(idx + 1, arr));
-}
+        return Math.max(arr[i], getMax(i+1, arr));
+    }
 }
